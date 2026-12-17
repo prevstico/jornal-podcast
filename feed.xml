@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de quinta-feira, 17 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-17.mp3" length="5660589" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>943</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de quarta-feira, 16 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Médicos saem do SNS</li><li>Orçamento: o braço de ferro continua</li><li>Aviões e comboios: um fim de ano com greves</li><li>Escolas: onde faltam professores</li><li>Economia: dinheiro para carregar carros elétricos</li><li>Galiza: as buscas continuam</li><li>Estíria: o orçamento dos cortes vai a votos</li><li>Van der Bellen perdoa dez presos</li><li>Taxa sobre os voos: quem paga?</li><li>Justiça e polícia</li><li>G20: Trump culpa Zelensky</li><li>Trump e Xi ao jantar</li><li>França: Lecornu resiste</li><li>Israel e a União Europeia</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Médicos saem do SNS</li><li>Orçamento: o braço de ferro continua</li><li>Aviões e comboios: um fim de ano com greves</li><li>Escolas: onde faltam professores</li><li>Economia: dinheiro para carregar carros elétricos</li><li>Galiza: as buscas continuam</li><li>Estíria: o orçamento dos cortes vai a votos</li><li>Van der Bellen perdoa dez presos</li><li>Taxa sobre os voos: quem paga?</li><li>Justiça e polícia</li><li>G20: Trump culpa Zelensky</li><li>Trump e Xi ao jantar</li><li>França: Lecornu resiste</li><li>Israel e a União Europeia</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-11</guid>
    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>911</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de quinta-feira, 10 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Galiza: buscas reforçadas</li><li>Orçamento: o Chega chumba a redação final</li><li>TAP: &quot;uma troca, não uma privatização&quot;</li><li>Gripe das aves em Santarém</li><li>Ataques informáticos: Ministério Público admite falta de meios</li><li>Serviço militar: a maior reforma em vinte anos</li><li>Hoje: nova ajuda social</li><li>Estados Unidos: juros sobem, e o Estado pode não parar</li><li>Irão: o país fecha por falta de energia</li><li>Ucrânia: tensão entre Kiev e Washington</li><li>Israel: votação decisiva</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Galiza: buscas reforçadas</li><li>Orçamento: o Chega chumba a redação final</li><li>TAP: &quot;uma troca, não uma privatização&quot;</li><li>Gripe das aves em Santarém</li><li>Ataques informáticos: Ministério Público admite falta de meios</li><li>Serviço militar: a maior reforma em vinte anos</li><li>Hoje: nova ajuda social</li><li>Estados Unidos: juros sobem, e o Estado pode não parar</li><li>Irão: o país fecha por falta de energia</li><li>Ucrânia: tensão entre Kiev e Washington</li><li>Israel: votação decisiva</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-10.mp3" length="5442861" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-10</guid>
-   <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
-   <itunes:duration>907</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
