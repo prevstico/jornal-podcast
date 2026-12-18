@@ -1,5 +1,32 @@
 [
  {
+  "dia": "2026-12-18",
+  "titulo": "Jornal de sexta-feira, 18 de dezembro de 2026",
+  "resumo": "Neste jornal: Morreu Judite de Sousa; Transportes: greves e passes; Política; Ciência e doutoramentos; Imigração; Justiça; Eletricidade; Estíria: orçamento aprovado, com mais dívida; Kneissl pode manter a cidadania; Serviços secretos atacados; Salários na informática; Ucrânia mais perto da União Europeia; Epstein: o Congresso derruba o veto de Trump; TikTok multado em Bruxelas; Banco Central Europeu; Guterres despede-se.",
+  "temas": [
+   "Morreu Judite de Sousa",
+   "Transportes: greves e passes",
+   "Política",
+   "Ciência e doutoramentos",
+   "Imigração",
+   "Justiça",
+   "Eletricidade",
+   "Estíria: orçamento aprovado, com mais dívida",
+   "Kneissl pode manter a cidadania",
+   "Serviços secretos atacados",
+   "Salários na informática",
+   "Ucrânia mais perto da União Europeia",
+   "Epstein: o Congresso derruba o veto de Trump",
+   "TikTok multado em Bruxelas",
+   "Banco Central Europeu",
+   "Guterres despede-se"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-18.mp3",
+  "bytes": 5841165,
+  "dur": 973,
+  "data": "Fri, 18 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-17",
   "titulo": "Jornal de quinta-feira, 17 de dezembro de 2026",
   "resumo": "Neste jornal: Orçamento: a decisão de Seguro; Defesa e dívida; Comboios: começam as greves; Política; Sociedade; Saúde; Economia e pescas; Comércio: salários sobem dois vírgula nove por cento; Stocker faz o balanço do ano; Estíria: hospitais e tribunais; Trump e Zelensky; Trump e Xi: nenhum acordo; Estados Unidos: agente acusado; Alemanha: o plano da AfD.",
@@ -140,27 +167,5 @@
   "bytes": 5394909,
   "dur": 899,
   "data": "Sat, 12 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-11",
-  "titulo": "Jornal de sexta-feira, 11 de dezembro de 2026",
-  "resumo": "Neste jornal: Galiza: a avioneta a setenta metros de profundidade; Orçamento: afinal, segue corrigido para Belém; Risco de pobreza sobe; INEM: a ministra no Parlamento; Moita: família encontrada morta em casa; Nova ajuda social aprovada; Vinheta e Klimaticket: subida travada; Israel: Eisenkot substitui Netanyahu; Estados Unidos: último dia para evitar a paralisação; Ucrânia: Putin promete Donetsk; Clima: o mês mais quente de sempre.",
-  "temas": [
-   "Galiza: a avioneta a setenta metros de profundidade",
-   "Orçamento: afinal, segue corrigido para Belém",
-   "Risco de pobreza sobe",
-   "INEM: a ministra no Parlamento",
-   "Moita: família encontrada morta em casa",
-   "Nova ajuda social aprovada",
-   "Vinheta e Klimaticket: subida travada",
-   "Israel: Eisenkot substitui Netanyahu",
-   "Estados Unidos: último dia para evitar a paralisação",
-   "Ucrânia: Putin promete Donetsk",
-   "Clima: o mês mais quente de sempre"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-11.mp3",
-  "bytes": 5470941,
-  "dur": 911,
-  "data": "Fri, 11 Dec 2026 06:00:00 +0100"
  }
 ]
