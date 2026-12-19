@@ -1,5 +1,31 @@
 [
  {
+  "dia": "2026-12-19",
+  "titulo": "Jornal de sábado, 19 de dezembro de 2026",
+  "resumo": "Neste jornal: Depressão Diane: aviso vermelho no litoral; Pandur: Portugal compra blindados austríacos; Comboios: sem acordo; Imigração: atrasos chegam às urgências; Justiça e segurança; Judite de Sousa: a homenagem; Estíria: autocarros em vez de comboios; Férias: os austríacos viajaram menos; Política; Justiça; Desporto: Hütter segunda em St. Moritz; Irão: minas em Ormuz; Estados Unidos fecham a porta aos carros chineses; Lampedusa: catorze mortos; Brasil: temporais.",
+  "temas": [
+   "Depressão Diane: aviso vermelho no litoral",
+   "Pandur: Portugal compra blindados austríacos",
+   "Comboios: sem acordo",
+   "Imigração: atrasos chegam às urgências",
+   "Justiça e segurança",
+   "Judite de Sousa: a homenagem",
+   "Estíria: autocarros em vez de comboios",
+   "Férias: os austríacos viajaram menos",
+   "Política",
+   "Justiça",
+   "Desporto: Hütter segunda em St. Moritz",
+   "Irão: minas em Ormuz",
+   "Estados Unidos fecham a porta aos carros chineses",
+   "Lampedusa: catorze mortos",
+   "Brasil: temporais"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-19.mp3",
+  "bytes": 5635965,
+  "dur": 939,
+  "data": "Sat, 19 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-18",
   "titulo": "Jornal de sexta-feira, 18 de dezembro de 2026",
   "resumo": "Neste jornal: Morreu Judite de Sousa; Transportes: greves e passes; Política; Ciência e doutoramentos; Imigração; Justiça; Eletricidade; Estíria: orçamento aprovado, com mais dívida; Kneissl pode manter a cidadania; Serviços secretos atacados; Salários na informática; Ucrânia mais perto da União Europeia; Epstein: o Congresso derruba o veto de Trump; TikTok multado em Bruxelas; Banco Central Europeu; Guterres despede-se.",
@@ -145,27 +171,5 @@
   "bytes": 5440413,
   "dur": 906,
   "data": "Sun, 13 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-12",
-  "titulo": "Jornal de sábado, 12 de dezembro de 2026",
-  "resumo": "Neste jornal: Educação: a maior mudança em décadas; Alentejo: polícias acusados de tráfico de pessoas; Habitação: manifestações em dezoito cidades; Orçamento: chega a Belém na terça-feira; Galiza: sexto dia de buscas sem novidades; Farmácias vão poder vacinar; Uma semana cheia de leis; Estados Unidos: o Estado não vai parar; Ucrânia: trégua de festas; Cuba: o ultimato de Washington; Israel: o primeiro dia de Eisenkot.",
-  "temas": [
-   "Educação: a maior mudança em décadas",
-   "Alentejo: polícias acusados de tráfico de pessoas",
-   "Habitação: manifestações em dezoito cidades",
-   "Orçamento: chega a Belém na terça-feira",
-   "Galiza: sexto dia de buscas sem novidades",
-   "Farmácias vão poder vacinar",
-   "Uma semana cheia de leis",
-   "Estados Unidos: o Estado não vai parar",
-   "Ucrânia: trégua de festas",
-   "Cuba: o ultimato de Washington",
-   "Israel: o primeiro dia de Eisenkot"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-12.mp3",
-  "bytes": 5394909,
-  "dur": 899,
-  "data": "Sat, 12 Dec 2026 06:00:00 +0100"
  }
 ]

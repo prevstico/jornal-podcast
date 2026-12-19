@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de sábado, 19 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-19.mp3" length="5635965" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>939</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de sexta-feira, 18 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Morreu Judite de Sousa</li><li>Transportes: greves e passes</li><li>Política</li><li>Ciência e doutoramentos</li><li>Imigração</li><li>Justiça</li><li>Eletricidade</li><li>Estíria: orçamento aprovado, com mais dívida</li><li>Kneissl pode manter a cidadania</li><li>Serviços secretos atacados</li><li>Salários na informática</li><li>Ucrânia mais perto da União Europeia</li><li>Epstein: o Congresso derruba o veto de Trump</li><li>TikTok multado em Bruxelas</li><li>Banco Central Europeu</li><li>Guterres despede-se</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Morreu Judite de Sousa</li><li>Transportes: greves e passes</li><li>Política</li><li>Ciência e doutoramentos</li><li>Imigração</li><li>Justiça</li><li>Eletricidade</li><li>Estíria: orçamento aprovado, com mais dívida</li><li>Kneissl pode manter a cidadania</li><li>Serviços secretos atacados</li><li>Salários na informática</li><li>Ucrânia mais perto da União Europeia</li><li>Epstein: o Congresso derruba o veto de Trump</li><li>TikTok multado em Bruxelas</li><li>Banco Central Europeu</li><li>Guterres despede-se</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-13</guid>
    <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>906</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de sábado, 12 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Educação: a maior mudança em décadas</li><li>Alentejo: polícias acusados de tráfico de pessoas</li><li>Habitação: manifestações em dezoito cidades</li><li>Orçamento: chega a Belém na terça-feira</li><li>Galiza: sexto dia de buscas sem novidades</li><li>Farmácias vão poder vacinar</li><li>Uma semana cheia de leis</li><li>Estados Unidos: o Estado não vai parar</li><li>Ucrânia: trégua de festas</li><li>Cuba: o ultimato de Washington</li><li>Israel: o primeiro dia de Eisenkot</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Educação: a maior mudança em décadas</li><li>Alentejo: polícias acusados de tráfico de pessoas</li><li>Habitação: manifestações em dezoito cidades</li><li>Orçamento: chega a Belém na terça-feira</li><li>Galiza: sexto dia de buscas sem novidades</li><li>Farmácias vão poder vacinar</li><li>Uma semana cheia de leis</li><li>Estados Unidos: o Estado não vai parar</li><li>Ucrânia: trégua de festas</li><li>Cuba: o ultimato de Washington</li><li>Israel: o primeiro dia de Eisenkot</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-12.mp3" length="5394909" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-12</guid>
-   <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>899</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
