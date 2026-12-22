@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+ <channel>
+  <title>Jornal PT, AT e Mundo</title>
+  <link>https://prevstico.github.io/jornal-podcast/</link>
+  <atom:link href="https://prevstico.github.io/jornal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>pt-PT</language>
+  <description>Jornal diário com as notícias de Portugal, da Áustria e do resto do mundo.</description>
+  <itunes:author>Jornal PT, AT e Mundo</itunes:author>
+  <itunes:image href="https://prevstico.github.io/jornal-podcast/capa.jpg"/>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+   <title>Jornal de terça-feira, 22 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Proteção Civil: bombeiros voltam a ter comando próprio</li><li>Ventura já teve alta</li><li>Orçamento: a decisão de Seguro</li><li>Jornalista detido: Carneiro fala de caso inaceitável</li><li>Habitação: PS quer um serviço nacional</li><li>Seguro elogia Marcelo</li><li>Desporto: menos incidentes, mas preocupações</li><li>Energia: preços ainda muito acima de há um ano</li><li>Asilo: o valor mais baixo desde 1997</li><li>Escolas: a nova disciplina de Media e Democracia</li><li>Natal: encomendas e garrafas</li><li>Desporto: Embacher e Brennsteiner</li><li>Líbano: o Hezbollah na rua</li><li>OpenAI: agentes fora do guião</li><li>Equador e Japão</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Proteção Civil: bombeiros voltam a ter comando próprio</li><li>Ventura já teve alta</li><li>Orçamento: a decisão de Seguro</li><li>Jornalista detido: Carneiro fala de caso inaceitável</li><li>Habitação: PS quer um serviço nacional</li><li>Seguro elogia Marcelo</li><li>Desporto: menos incidentes, mas preocupações</li><li>Energia: preços ainda muito acima de há um ano</li><li>Asilo: o valor mais baixo desde 1997</li><li>Escolas: a nova disciplina de Media e Democracia</li><li>Natal: encomendas e garrafas</li><li>Desporto: Embacher e Brennsteiner</li><li>Líbano: o Hezbollah na rua</li><li>OpenAI: agentes fora do guião</li><li>Equador e Japão</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-22.mp3" length="5418381" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-22</guid>
+   <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>903</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de segunda-feira, 21 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Comboios: o fim de semana da greve</li><li>Jornalista detido: polémica com a Polícia Judiciária</li><li>Orçamento: decisão antes do Natal</li><li>Estradas: começámos mal</li><li>Habitação: imóveis do Estado para as câmaras</li><li>Oeiras: gestores têm de devolver dinheiro</li><li>Redes sociais: queixas triplicaram</li><li>Açores: ataque informático</li><li>Asilo: o número mais baixo desde 1997</li><li>Cuidados: metade dos recursos tem razão</li><li>Estíria: camião de vitelos travado</li><li>Neve e montanha</li><li>França: um sábado de tensão</li><li>Berlim: mercado de Natal</li><li>Mar Negro: Roménia acusa a Rússia</li><li>Cuba: ameaça a Raúl Castro</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Comboios: o fim de semana da greve</li><li>Jornalista detido: polémica com a Polícia Judiciária</li><li>Orçamento: decisão antes do Natal</li><li>Estradas: começámos mal</li><li>Habitação: imóveis do Estado para as câmaras</li><li>Oeiras: gestores têm de devolver dinheiro</li><li>Redes sociais: queixas triplicaram</li><li>Açores: ataque informático</li><li>Asilo: o número mais baixo desde 1997</li><li>Cuidados: metade dos recursos tem razão</li><li>Estíria: camião de vitelos travado</li><li>Neve e montanha</li><li>França: um sábado de tensão</li><li>Berlim: mercado de Natal</li><li>Mar Negro: Roménia acusa a Rússia</li><li>Cuba: ameaça a Raúl Castro</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-21.mp3" length="5606445" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>934</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de domingo, 20 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Mar muito perigoso até à tarde</li><li>Ventura operado de urgência</li><li>Glória: Carris constituída arguida</li><li>Seguro e a pobreza</li><li>Estradas: quatro mortos no primeiro dia</li><li>Economia: aviões em Viseu</li><li>Ciência e imigração</li><li>Graz: orçamento aprovado</li><li>Vigilância das mensagens</li><li>Economia: gorjetas e a app jö</li><li>Mangione condenado</li><li>Glossip em liberdade</li><li>Maduro e as apostas</li><li>Israel não sai de Gaza</li><li>Ucrânia: tréguas de Natal</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Mar muito perigoso até à tarde</li><li>Ventura operado de urgência</li><li>Glória: Carris constituída arguida</li><li>Seguro e a pobreza</li><li>Estradas: quatro mortos no primeiro dia</li><li>Economia: aviões em Viseu</li><li>Ciência e imigração</li><li>Graz: orçamento aprovado</li><li>Vigilância das mensagens</li><li>Economia: gorjetas e a app jö</li><li>Mangione condenado</li><li>Glossip em liberdade</li><li>Maduro e as apostas</li><li>Israel não sai de Gaza</li><li>Ucrânia: tréguas de Natal</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-20.mp3" length="5564397" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>927</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de sábado, 19 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-19.mp3" length="5635965" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>939</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de sexta-feira, 18 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Morreu Judite de Sousa</li><li>Transportes: greves e passes</li><li>Política</li><li>Ciência e doutoramentos</li><li>Imigração</li><li>Justiça</li><li>Eletricidade</li><li>Estíria: orçamento aprovado, com mais dívida</li><li>Kneissl pode manter a cidadania</li><li>Serviços secretos atacados</li><li>Salários na informática</li><li>Ucrânia mais perto da União Europeia</li><li>Epstein: o Congresso derruba o veto de Trump</li><li>TikTok multado em Bruxelas</li><li>Banco Central Europeu</li><li>Guterres despede-se</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Morreu Judite de Sousa</li><li>Transportes: greves e passes</li><li>Política</li><li>Ciência e doutoramentos</li><li>Imigração</li><li>Justiça</li><li>Eletricidade</li><li>Estíria: orçamento aprovado, com mais dívida</li><li>Kneissl pode manter a cidadania</li><li>Serviços secretos atacados</li><li>Salários na informática</li><li>Ucrânia mais perto da União Europeia</li><li>Epstein: o Congresso derruba o veto de Trump</li><li>TikTok multado em Bruxelas</li><li>Banco Central Europeu</li><li>Guterres despede-se</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-18.mp3" length="5841165" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>973</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de quinta-feira, 17 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-17.mp3" length="5660589" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>943</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jornal de quarta-feira, 16 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Médicos saem do SNS</li><li>Orçamento: o braço de ferro continua</li><li>Aviões e comboios: um fim de ano com greves</li><li>Escolas: onde faltam professores</li><li>Economia: dinheiro para carregar carros elétricos</li><li>Galiza: as buscas continuam</li><li>Estíria: o orçamento dos cortes vai a votos</li><li>Van der Bellen perdoa dez presos</li><li>Taxa sobre os voos: quem paga?</li><li>Justiça e polícia</li><li>G20: Trump culpa Zelensky</li><li>Trump e Xi ao jantar</li><li>França: Lecornu resiste</li><li>Israel e a União Europeia</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Médicos saem do SNS</li><li>Orçamento: o braço de ferro continua</li><li>Aviões e comboios: um fim de ano com greves</li><li>Escolas: onde faltam professores</li><li>Economia: dinheiro para carregar carros elétricos</li><li>Galiza: as buscas continuam</li><li>Estíria: o orçamento dos cortes vai a votos</li><li>Van der Bellen perdoa dez presos</li><li>Taxa sobre os voos: quem paga?</li><li>Justiça e polícia</li><li>G20: Trump culpa Zelensky</li><li>Trump e Xi ao jantar</li><li>França: Lecornu resiste</li><li>Israel e a União Europeia</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-16.mp3" length="5543661" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>923</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
