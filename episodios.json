@@ -1,5 +1,30 @@
 [
  {
+  "dia": "2026-12-23",
+  "titulo": "Jornal de quarta-feira, 23 de dezembro de 2026",
+  "resumo": "Neste jornal: Esquadra do Rato: polícias condenados; Caixa Geral de Depósitos: ciberataque; Poupança: a quebra mais longa desde a crise financeira; Política: estabilidade e sondagens; O Papa vem a Portugal; Futebol: Porto isolado no Natal; Sturm Graz: novo treinador; Bancos: aplicações bloqueadas; Algoritmos e espionagem; Estíria e outras regiões; ONU: uma mulher no topo, para já; Médio Oriente: tensão com o Irão; Sérvia e Grécia; Gronelândia e Moçambique.",
+  "temas": [
+   "Esquadra do Rato: polícias condenados",
+   "Caixa Geral de Depósitos: ciberataque",
+   "Poupança: a quebra mais longa desde a crise financeira",
+   "Política: estabilidade e sondagens",
+   "O Papa vem a Portugal",
+   "Futebol: Porto isolado no Natal",
+   "Sturm Graz: novo treinador",
+   "Bancos: aplicações bloqueadas",
+   "Algoritmos e espionagem",
+   "Estíria e outras regiões",
+   "ONU: uma mulher no topo, para já",
+   "Médio Oriente: tensão com o Irão",
+   "Sérvia e Grécia",
+   "Gronelândia e Moçambique"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-23.mp3",
+  "bytes": 5564541,
+  "dur": 927,
+  "data": "Wed, 23 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-22",
   "titulo": "Jornal de terça-feira, 22 de dezembro de 2026",
   "resumo": "Neste jornal: Proteção Civil: bombeiros voltam a ter comando próprio; Ventura já teve alta; Orçamento: a decisão de Seguro; Jornalista detido: Carneiro fala de caso inaceitável; Habitação: PS quer um serviço nacional; Seguro elogia Marcelo; Desporto: menos incidentes, mas preocupações; Energia: preços ainda muito acima de há um ano; Asilo: o valor mais baixo desde 1997; Escolas: a nova disciplina de Media e Democracia; Natal: encomendas e garrafas; Desporto: Embacher e Brennsteiner; Líbano: o Hezbollah na rua; OpenAI: agentes fora do guião; Equador e Japão.",
@@ -155,30 +180,5 @@
   "bytes": 5660589,
   "dur": 943,
   "data": "Thu, 17 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-16",
-  "titulo": "Jornal de quarta-feira, 16 de dezembro de 2026",
-  "resumo": "Neste jornal: Médicos saem do SNS; Orçamento: o braço de ferro continua; Aviões e comboios: um fim de ano com greves; Escolas: onde faltam professores; Economia: dinheiro para carregar carros elétricos; Galiza: as buscas continuam; Estíria: o orçamento dos cortes vai a votos; Van der Bellen perdoa dez presos; Taxa sobre os voos: quem paga?; Justiça e polícia; G20: Trump culpa Zelensky; Trump e Xi ao jantar; França: Lecornu resiste; Israel e a União Europeia.",
-  "temas": [
-   "Médicos saem do SNS",
-   "Orçamento: o braço de ferro continua",
-   "Aviões e comboios: um fim de ano com greves",
-   "Escolas: onde faltam professores",
-   "Economia: dinheiro para carregar carros elétricos",
-   "Galiza: as buscas continuam",
-   "Estíria: o orçamento dos cortes vai a votos",
-   "Van der Bellen perdoa dez presos",
-   "Taxa sobre os voos: quem paga?",
-   "Justiça e polícia",
-   "G20: Trump culpa Zelensky",
-   "Trump e Xi ao jantar",
-   "França: Lecornu resiste",
-   "Israel e a União Europeia"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-16.mp3",
-  "bytes": 5543661,
-  "dur": 923,
-  "data": "Wed, 16 Dec 2026 06:00:00 +0100"
  }
 ]
