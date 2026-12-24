@@ -1,5 +1,29 @@
 [
  {
+  "dia": "2026-12-24",
+  "titulo": "Jornal de quinta-feira, 24 de dezembro de 2026",
+  "resumo": "Neste jornal: Orçamento: promulgado, mas com dúvidas; Caixa Geral de Depósitos: a aplicação continua parada; Portugueses a viver sozinhos; Nazaré: um novo recorde do mundo?; Dois mil e vinte e seis: um ano de calor e seca; Estíria: despedimentos e contas públicas; Centros de dados e o consumo de energia; Futebol: Laimer outra vez; Ucrânia: ataques antes das tréguas; Sérvia: drones russos?; Israel e o Irão; Estados Unidos: a Casa Branca e a Cruz Vermelha; Clint Eastwood.",
+  "temas": [
+   "Orçamento: promulgado, mas com dúvidas",
+   "Caixa Geral de Depósitos: a aplicação continua parada",
+   "Portugueses a viver sozinhos",
+   "Nazaré: um novo recorde do mundo?",
+   "Dois mil e vinte e seis: um ano de calor e seca",
+   "Estíria: despedimentos e contas públicas",
+   "Centros de dados e o consumo de energia",
+   "Futebol: Laimer outra vez",
+   "Ucrânia: ataques antes das tréguas",
+   "Sérvia: drones russos?",
+   "Israel e o Irão",
+   "Estados Unidos: a Casa Branca e a Cruz Vermelha",
+   "Clint Eastwood"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-24.mp3",
+  "bytes": 5623149,
+  "dur": 937,
+  "data": "Thu, 24 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-23",
   "titulo": "Jornal de quarta-feira, 23 de dezembro de 2026",
   "resumo": "Neste jornal: Esquadra do Rato: polícias condenados; Caixa Geral de Depósitos: ciberataque; Poupança: a quebra mais longa desde a crise financeira; Política: estabilidade e sondagens; O Papa vem a Portugal; Futebol: Porto isolado no Natal; Sturm Graz: novo treinador; Bancos: aplicações bloqueadas; Algoritmos e espionagem; Estíria e outras regiões; ONU: uma mulher no topo, para já; Médio Oriente: tensão com o Irão; Sérvia e Grécia; Gronelândia e Moçambique.",
@@ -155,30 +179,5 @@
   "bytes": 5841165,
   "dur": 973,
   "data": "Fri, 18 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-17",
-  "titulo": "Jornal de quinta-feira, 17 de dezembro de 2026",
-  "resumo": "Neste jornal: Orçamento: a decisão de Seguro; Defesa e dívida; Comboios: começam as greves; Política; Sociedade; Saúde; Economia e pescas; Comércio: salários sobem dois vírgula nove por cento; Stocker faz o balanço do ano; Estíria: hospitais e tribunais; Trump e Zelensky; Trump e Xi: nenhum acordo; Estados Unidos: agente acusado; Alemanha: o plano da AfD.",
-  "temas": [
-   "Orçamento: a decisão de Seguro",
-   "Defesa e dívida",
-   "Comboios: começam as greves",
-   "Política",
-   "Sociedade",
-   "Saúde",
-   "Economia e pescas",
-   "Comércio: salários sobem dois vírgula nove por cento",
-   "Stocker faz o balanço do ano",
-   "Estíria: hospitais e tribunais",
-   "Trump e Zelensky",
-   "Trump e Xi: nenhum acordo",
-   "Estados Unidos: agente acusado",
-   "Alemanha: o plano da AfD"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-17.mp3",
-  "bytes": 5660589,
-  "dur": 943,
-  "data": "Thu, 17 Dec 2026 06:00:00 +0100"
  }
 ]

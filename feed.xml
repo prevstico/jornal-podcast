@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de quinta-feira, 24 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: promulgado, mas com dúvidas</li><li>Caixa Geral de Depósitos: a aplicação continua parada</li><li>Portugueses a viver sozinhos</li><li>Nazaré: um novo recorde do mundo?</li><li>Dois mil e vinte e seis: um ano de calor e seca</li><li>Estíria: despedimentos e contas públicas</li><li>Centros de dados e o consumo de energia</li><li>Futebol: Laimer outra vez</li><li>Ucrânia: ataques antes das tréguas</li><li>Sérvia: drones russos?</li><li>Israel e o Irão</li><li>Estados Unidos: a Casa Branca e a Cruz Vermelha</li><li>Clint Eastwood</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: promulgado, mas com dúvidas</li><li>Caixa Geral de Depósitos: a aplicação continua parada</li><li>Portugueses a viver sozinhos</li><li>Nazaré: um novo recorde do mundo?</li><li>Dois mil e vinte e seis: um ano de calor e seca</li><li>Estíria: despedimentos e contas públicas</li><li>Centros de dados e o consumo de energia</li><li>Futebol: Laimer outra vez</li><li>Ucrânia: ataques antes das tréguas</li><li>Sérvia: drones russos?</li><li>Israel e o Irão</li><li>Estados Unidos: a Casa Branca e a Cruz Vermelha</li><li>Clint Eastwood</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-24.mp3" length="5623149" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>937</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de quarta-feira, 23 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Esquadra do Rato: polícias condenados</li><li>Caixa Geral de Depósitos: ciberataque</li><li>Poupança: a quebra mais longa desde a crise financeira</li><li>Política: estabilidade e sondagens</li><li>O Papa vem a Portugal</li><li>Futebol: Porto isolado no Natal</li><li>Sturm Graz: novo treinador</li><li>Bancos: aplicações bloqueadas</li><li>Algoritmos e espionagem</li><li>Estíria e outras regiões</li><li>ONU: uma mulher no topo, para já</li><li>Médio Oriente: tensão com o Irão</li><li>Sérvia e Grécia</li><li>Gronelândia e Moçambique</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Esquadra do Rato: polícias condenados</li><li>Caixa Geral de Depósitos: ciberataque</li><li>Poupança: a quebra mais longa desde a crise financeira</li><li>Política: estabilidade e sondagens</li><li>O Papa vem a Portugal</li><li>Futebol: Porto isolado no Natal</li><li>Sturm Graz: novo treinador</li><li>Bancos: aplicações bloqueadas</li><li>Algoritmos e espionagem</li><li>Estíria e outras regiões</li><li>ONU: uma mulher no topo, para já</li><li>Médio Oriente: tensão com o Irão</li><li>Sérvia e Grécia</li><li>Gronelândia e Moçambique</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-18</guid>
    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>973</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de quinta-feira, 17 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: a decisão de Seguro</li><li>Defesa e dívida</li><li>Comboios: começam as greves</li><li>Política</li><li>Sociedade</li><li>Saúde</li><li>Economia e pescas</li><li>Comércio: salários sobem dois vírgula nove por cento</li><li>Stocker faz o balanço do ano</li><li>Estíria: hospitais e tribunais</li><li>Trump e Zelensky</li><li>Trump e Xi: nenhum acordo</li><li>Estados Unidos: agente acusado</li><li>Alemanha: o plano da AfD</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-17.mp3" length="5660589" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-17</guid>
-   <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>943</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
