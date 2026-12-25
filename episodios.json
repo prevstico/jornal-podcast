@@ -1,5 +1,31 @@
 [
  {
+  "dia": "2026-12-25",
+  "titulo": "Jornal de sexta-feira, 25 de dezembro de 2026",
+  "resumo": "Neste jornal: Caixa Geral de Depósitos: serviços digitais \"brevemente\"; IVA zero: pode nunca chegar; Contas públicas: défice no fim do ano; Caso do Rato: vinte e cinco processos disciplinares; Segurança: monóxido de carbono e pirotecnia; Estíria: onda de infeções; Campas vandalizadas com suásticas; Ciberataque à KELAG; Política: reforma da saúde e críticas a Karner; Ucrânia: trégua depois de um dia de fogo; ONU: Pollard confirmada; Israel e a União Europeia; Sérvia: novo primeiro-ministro; Brasil: planos de atentados; América do Sul: chuvas mortais.",
+  "temas": [
+   "Caixa Geral de Depósitos: serviços digitais \"brevemente\"",
+   "IVA zero: pode nunca chegar",
+   "Contas públicas: défice no fim do ano",
+   "Caso do Rato: vinte e cinco processos disciplinares",
+   "Segurança: monóxido de carbono e pirotecnia",
+   "Estíria: onda de infeções",
+   "Campas vandalizadas com suásticas",
+   "Ciberataque à KELAG",
+   "Política: reforma da saúde e críticas a Karner",
+   "Ucrânia: trégua depois de um dia de fogo",
+   "ONU: Pollard confirmada",
+   "Israel e a União Europeia",
+   "Sérvia: novo primeiro-ministro",
+   "Brasil: planos de atentados",
+   "América do Sul: chuvas mortais"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-25.mp3",
+  "bytes": 5601117,
+  "dur": 933,
+  "data": "Fri, 25 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-24",
   "titulo": "Jornal de quinta-feira, 24 de dezembro de 2026",
   "resumo": "Neste jornal: Orçamento: promulgado, mas com dúvidas; Caixa Geral de Depósitos: a aplicação continua parada; Portugueses a viver sozinhos; Nazaré: um novo recorde do mundo?; Dois mil e vinte e seis: um ano de calor e seca; Estíria: despedimentos e contas públicas; Centros de dados e o consumo de energia; Futebol: Laimer outra vez; Ucrânia: ataques antes das tréguas; Sérvia: drones russos?; Israel e o Irão; Estados Unidos: a Casa Branca e a Cruz Vermelha; Clint Eastwood.",
@@ -152,32 +178,5 @@
   "bytes": 5635965,
   "dur": 939,
   "data": "Sat, 19 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-18",
-  "titulo": "Jornal de sexta-feira, 18 de dezembro de 2026",
-  "resumo": "Neste jornal: Morreu Judite de Sousa; Transportes: greves e passes; Política; Ciência e doutoramentos; Imigração; Justiça; Eletricidade; Estíria: orçamento aprovado, com mais dívida; Kneissl pode manter a cidadania; Serviços secretos atacados; Salários na informática; Ucrânia mais perto da União Europeia; Epstein: o Congresso derruba o veto de Trump; TikTok multado em Bruxelas; Banco Central Europeu; Guterres despede-se.",
-  "temas": [
-   "Morreu Judite de Sousa",
-   "Transportes: greves e passes",
-   "Política",
-   "Ciência e doutoramentos",
-   "Imigração",
-   "Justiça",
-   "Eletricidade",
-   "Estíria: orçamento aprovado, com mais dívida",
-   "Kneissl pode manter a cidadania",
-   "Serviços secretos atacados",
-   "Salários na informática",
-   "Ucrânia mais perto da União Europeia",
-   "Epstein: o Congresso derruba o veto de Trump",
-   "TikTok multado em Bruxelas",
-   "Banco Central Europeu",
-   "Guterres despede-se"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-18.mp3",
-  "bytes": 5841165,
-  "dur": 973,
-  "data": "Fri, 18 Dec 2026 06:00:00 +0100"
  }
 ]
