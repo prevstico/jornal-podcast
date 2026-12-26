@@ -1,5 +1,26 @@
 [
  {
+  "dia": "2026-12-26",
+  "titulo": "Jornal de sábado, 26 de dezembro de 2026",
+  "resumo": "Neste jornal: Caixa Geral de Depósitos: de volta, com cuidados; PS promete lutar pelo IVA zero; Saúde: urgências no Natal; Licht ins Dunkel: quase dezoito milhões; Estíria: cortes sociais e forragem cara; Turismo de inverno a arrancar bem; O Papa: \"despertemos\"; Ucrânia: a trégua aguenta; Venezuela: o sismo esquecido; Cuba e Espanha.",
+  "temas": [
+   "Caixa Geral de Depósitos: de volta, com cuidados",
+   "PS promete lutar pelo IVA zero",
+   "Saúde: urgências no Natal",
+   "Licht ins Dunkel: quase dezoito milhões",
+   "Estíria: cortes sociais e forragem cara",
+   "Turismo de inverno a arrancar bem",
+   "O Papa: \"despertemos\"",
+   "Ucrânia: a trégua aguenta",
+   "Venezuela: o sismo esquecido",
+   "Cuba e Espanha"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-26.mp3",
+  "bytes": 5689965,
+  "dur": 948,
+  "data": "Sat, 26 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-25",
   "titulo": "Jornal de sexta-feira, 25 de dezembro de 2026",
   "resumo": "Neste jornal: Caixa Geral de Depósitos: serviços digitais \"brevemente\"; IVA zero: pode nunca chegar; Contas públicas: défice no fim do ano; Caso do Rato: vinte e cinco processos disciplinares; Segurança: monóxido de carbono e pirotecnia; Estíria: onda de infeções; Campas vandalizadas com suásticas; Ciberataque à KELAG; Política: reforma da saúde e críticas a Karner; Ucrânia: trégua depois de um dia de fogo; ONU: Pollard confirmada; Israel e a União Europeia; Sérvia: novo primeiro-ministro; Brasil: planos de atentados; América do Sul: chuvas mortais.",
@@ -152,31 +173,5 @@
   "bytes": 5564397,
   "dur": 927,
   "data": "Sun, 20 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-19",
-  "titulo": "Jornal de sábado, 19 de dezembro de 2026",
-  "resumo": "Neste jornal: Depressão Diane: aviso vermelho no litoral; Pandur: Portugal compra blindados austríacos; Comboios: sem acordo; Imigração: atrasos chegam às urgências; Justiça e segurança; Judite de Sousa: a homenagem; Estíria: autocarros em vez de comboios; Férias: os austríacos viajaram menos; Política; Justiça; Desporto: Hütter segunda em St. Moritz; Irão: minas em Ormuz; Estados Unidos fecham a porta aos carros chineses; Lampedusa: catorze mortos; Brasil: temporais.",
-  "temas": [
-   "Depressão Diane: aviso vermelho no litoral",
-   "Pandur: Portugal compra blindados austríacos",
-   "Comboios: sem acordo",
-   "Imigração: atrasos chegam às urgências",
-   "Justiça e segurança",
-   "Judite de Sousa: a homenagem",
-   "Estíria: autocarros em vez de comboios",
-   "Férias: os austríacos viajaram menos",
-   "Política",
-   "Justiça",
-   "Desporto: Hütter segunda em St. Moritz",
-   "Irão: minas em Ormuz",
-   "Estados Unidos fecham a porta aos carros chineses",
-   "Lampedusa: catorze mortos",
-   "Brasil: temporais"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-19.mp3",
-  "bytes": 5635965,
-  "dur": 939,
-  "data": "Sat, 19 Dec 2026 06:00:00 +0100"
  }
 ]

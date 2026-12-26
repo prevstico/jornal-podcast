@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de sábado, 26 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-26.mp3" length="5689965" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-26</guid>
+   <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>948</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de sexta-feira, 25 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: serviços digitais &quot;brevemente&quot;</li><li>IVA zero: pode nunca chegar</li><li>Contas públicas: défice no fim do ano</li><li>Caso do Rato: vinte e cinco processos disciplinares</li><li>Segurança: monóxido de carbono e pirotecnia</li><li>Estíria: onda de infeções</li><li>Campas vandalizadas com suásticas</li><li>Ciberataque à KELAG</li><li>Política: reforma da saúde e críticas a Karner</li><li>Ucrânia: trégua depois de um dia de fogo</li><li>ONU: Pollard confirmada</li><li>Israel e a União Europeia</li><li>Sérvia: novo primeiro-ministro</li><li>Brasil: planos de atentados</li><li>América do Sul: chuvas mortais</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: serviços digitais &quot;brevemente&quot;</li><li>IVA zero: pode nunca chegar</li><li>Contas públicas: défice no fim do ano</li><li>Caso do Rato: vinte e cinco processos disciplinares</li><li>Segurança: monóxido de carbono e pirotecnia</li><li>Estíria: onda de infeções</li><li>Campas vandalizadas com suásticas</li><li>Ciberataque à KELAG</li><li>Política: reforma da saúde e críticas a Karner</li><li>Ucrânia: trégua depois de um dia de fogo</li><li>ONU: Pollard confirmada</li><li>Israel e a União Europeia</li><li>Sérvia: novo primeiro-ministro</li><li>Brasil: planos de atentados</li><li>América do Sul: chuvas mortais</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-20</guid>
    <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>927</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de sábado, 19 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Depressão Diane: aviso vermelho no litoral</li><li>Pandur: Portugal compra blindados austríacos</li><li>Comboios: sem acordo</li><li>Imigração: atrasos chegam às urgências</li><li>Justiça e segurança</li><li>Judite de Sousa: a homenagem</li><li>Estíria: autocarros em vez de comboios</li><li>Férias: os austríacos viajaram menos</li><li>Política</li><li>Justiça</li><li>Desporto: Hütter segunda em St. Moritz</li><li>Irão: minas em Ormuz</li><li>Estados Unidos fecham a porta aos carros chineses</li><li>Lampedusa: catorze mortos</li><li>Brasil: temporais</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-19.mp3" length="5635965" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-19</guid>
-   <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>939</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
