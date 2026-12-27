@@ -1,5 +1,28 @@
 [
  {
+  "dia": "2026-12-27",
+  "titulo": "Jornal de domingo, 27 de dezembro de 2026",
+  "resumo": "Neste jornal: Greve na Ryanair; Lisboa: o lixo acumula-se; Póvoa de Varzim: jovem desaparecido no mar; O que muda em dois mil e vinte e sete; Avalanches: perigo elevado; Estíria: cortes em cima da mesa; Política nacional: Stocker e a vigilância; Finlândia abate míssil russo; Ucrânia: fim da trégua; Sérvia vai a votos; Mensagens de Natal: Trump e Carlos terceiro; Cuba cada vez mais isolada.",
+  "temas": [
+   "Greve na Ryanair",
+   "Lisboa: o lixo acumula-se",
+   "Póvoa de Varzim: jovem desaparecido no mar",
+   "O que muda em dois mil e vinte e sete",
+   "Avalanches: perigo elevado",
+   "Estíria: cortes em cima da mesa",
+   "Política nacional: Stocker e a vigilância",
+   "Finlândia abate míssil russo",
+   "Ucrânia: fim da trégua",
+   "Sérvia vai a votos",
+   "Mensagens de Natal: Trump e Carlos terceiro",
+   "Cuba cada vez mais isolada"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-27.mp3",
+  "bytes": 5602269,
+  "dur": 933,
+  "data": "Sun, 27 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-26",
   "titulo": "Jornal de sábado, 26 de dezembro de 2026",
   "resumo": "Neste jornal: Caixa Geral de Depósitos: de volta, com cuidados; PS promete lutar pelo IVA zero; Saúde: urgências no Natal; Licht ins Dunkel: quase dezoito milhões; Estíria: cortes sociais e forragem cara; Turismo de inverno a arrancar bem; O Papa: \"despertemos\"; Ucrânia: a trégua aguenta; Venezuela: o sismo esquecido; Cuba e Espanha.",
@@ -147,31 +170,5 @@
   "bytes": 5606445,
   "dur": 934,
   "data": "Mon, 21 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-20",
-  "titulo": "Jornal de domingo, 20 de dezembro de 2026",
-  "resumo": "Neste jornal: Mar muito perigoso até à tarde; Ventura operado de urgência; Glória: Carris constituída arguida; Seguro e a pobreza; Estradas: quatro mortos no primeiro dia; Economia: aviões em Viseu; Ciência e imigração; Graz: orçamento aprovado; Vigilância das mensagens; Economia: gorjetas e a app jö; Mangione condenado; Glossip em liberdade; Maduro e as apostas; Israel não sai de Gaza; Ucrânia: tréguas de Natal.",
-  "temas": [
-   "Mar muito perigoso até à tarde",
-   "Ventura operado de urgência",
-   "Glória: Carris constituída arguida",
-   "Seguro e a pobreza",
-   "Estradas: quatro mortos no primeiro dia",
-   "Economia: aviões em Viseu",
-   "Ciência e imigração",
-   "Graz: orçamento aprovado",
-   "Vigilância das mensagens",
-   "Economia: gorjetas e a app jö",
-   "Mangione condenado",
-   "Glossip em liberdade",
-   "Maduro e as apostas",
-   "Israel não sai de Gaza",
-   "Ucrânia: tréguas de Natal"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-20.mp3",
-  "bytes": 5564397,
-  "dur": 927,
-  "data": "Sun, 20 Dec 2026 06:00:00 +0100"
  }
 ]

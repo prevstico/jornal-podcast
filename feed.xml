@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de domingo, 27 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Greve na Ryanair</li><li>Lisboa: o lixo acumula-se</li><li>Póvoa de Varzim: jovem desaparecido no mar</li><li>O que muda em dois mil e vinte e sete</li><li>Avalanches: perigo elevado</li><li>Estíria: cortes em cima da mesa</li><li>Política nacional: Stocker e a vigilância</li><li>Finlândia abate míssil russo</li><li>Ucrânia: fim da trégua</li><li>Sérvia vai a votos</li><li>Mensagens de Natal: Trump e Carlos terceiro</li><li>Cuba cada vez mais isolada</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Greve na Ryanair</li><li>Lisboa: o lixo acumula-se</li><li>Póvoa de Varzim: jovem desaparecido no mar</li><li>O que muda em dois mil e vinte e sete</li><li>Avalanches: perigo elevado</li><li>Estíria: cortes em cima da mesa</li><li>Política nacional: Stocker e a vigilância</li><li>Finlândia abate míssil russo</li><li>Ucrânia: fim da trégua</li><li>Sérvia vai a votos</li><li>Mensagens de Natal: Trump e Carlos terceiro</li><li>Cuba cada vez mais isolada</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-27.mp3" length="5602269" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-27</guid>
+   <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>933</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de sábado, 26 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-21</guid>
    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>934</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de domingo, 20 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Mar muito perigoso até à tarde</li><li>Ventura operado de urgência</li><li>Glória: Carris constituída arguida</li><li>Seguro e a pobreza</li><li>Estradas: quatro mortos no primeiro dia</li><li>Economia: aviões em Viseu</li><li>Ciência e imigração</li><li>Graz: orçamento aprovado</li><li>Vigilância das mensagens</li><li>Economia: gorjetas e a app jö</li><li>Mangione condenado</li><li>Glossip em liberdade</li><li>Maduro e as apostas</li><li>Israel não sai de Gaza</li><li>Ucrânia: tréguas de Natal</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Mar muito perigoso até à tarde</li><li>Ventura operado de urgência</li><li>Glória: Carris constituída arguida</li><li>Seguro e a pobreza</li><li>Estradas: quatro mortos no primeiro dia</li><li>Economia: aviões em Viseu</li><li>Ciência e imigração</li><li>Graz: orçamento aprovado</li><li>Vigilância das mensagens</li><li>Economia: gorjetas e a app jö</li><li>Mangione condenado</li><li>Glossip em liberdade</li><li>Maduro e as apostas</li><li>Israel não sai de Gaza</li><li>Ucrânia: tréguas de Natal</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-20.mp3" length="5564397" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-20</guid>
-   <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>927</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
