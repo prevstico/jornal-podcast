@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de segunda-feira, 28 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Ryanair: segundo dia de greve</li><li>Lisboa: greve no lixo</li><li>Violência contra as mulheres</li><li>Política: a mensagem de Natal de Montenegro</li><li>Estradas e tempo</li><li>Concerto de Ano Novo: polémica com o maestro</li><li>Áustria vai presidir à OSCE</li><li>Política: economia e reformas</li><li>Estíria: incêndios de Natal e avalanches</li><li>Sérvia: vitória esmagadora de Saičić</li><li>Ucrânia: ataques depois da trégua</li><li>Cuba: navio de guerra à vista</li><li>Médio Oriente: Israel e Líbano</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Ryanair: segundo dia de greve</li><li>Lisboa: greve no lixo</li><li>Violência contra as mulheres</li><li>Política: a mensagem de Natal de Montenegro</li><li>Estradas e tempo</li><li>Concerto de Ano Novo: polémica com o maestro</li><li>Áustria vai presidir à OSCE</li><li>Política: economia e reformas</li><li>Estíria: incêndios de Natal e avalanches</li><li>Sérvia: vitória esmagadora de Saičić</li><li>Ucrânia: ataques depois da trégua</li><li>Cuba: navio de guerra à vista</li><li>Médio Oriente: Israel e Líbano</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-28.mp3" length="5554461" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>925</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de domingo, 27 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Greve na Ryanair</li><li>Lisboa: o lixo acumula-se</li><li>Póvoa de Varzim: jovem desaparecido no mar</li><li>O que muda em dois mil e vinte e sete</li><li>Avalanches: perigo elevado</li><li>Estíria: cortes em cima da mesa</li><li>Política nacional: Stocker e a vigilância</li><li>Finlândia abate míssil russo</li><li>Ucrânia: fim da trégua</li><li>Sérvia vai a votos</li><li>Mensagens de Natal: Trump e Carlos terceiro</li><li>Cuba cada vez mais isolada</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Greve na Ryanair</li><li>Lisboa: o lixo acumula-se</li><li>Póvoa de Varzim: jovem desaparecido no mar</li><li>O que muda em dois mil e vinte e sete</li><li>Avalanches: perigo elevado</li><li>Estíria: cortes em cima da mesa</li><li>Política nacional: Stocker e a vigilância</li><li>Finlândia abate míssil russo</li><li>Ucrânia: fim da trégua</li><li>Sérvia vai a votos</li><li>Mensagens de Natal: Trump e Carlos terceiro</li><li>Cuba cada vez mais isolada</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-22</guid>
    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>903</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de segunda-feira, 21 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Comboios: o fim de semana da greve</li><li>Jornalista detido: polémica com a Polícia Judiciária</li><li>Orçamento: decisão antes do Natal</li><li>Estradas: começámos mal</li><li>Habitação: imóveis do Estado para as câmaras</li><li>Oeiras: gestores têm de devolver dinheiro</li><li>Redes sociais: queixas triplicaram</li><li>Açores: ataque informático</li><li>Asilo: o número mais baixo desde 1997</li><li>Cuidados: metade dos recursos tem razão</li><li>Estíria: camião de vitelos travado</li><li>Neve e montanha</li><li>França: um sábado de tensão</li><li>Berlim: mercado de Natal</li><li>Mar Negro: Roménia acusa a Rússia</li><li>Cuba: ameaça a Raúl Castro</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Comboios: o fim de semana da greve</li><li>Jornalista detido: polémica com a Polícia Judiciária</li><li>Orçamento: decisão antes do Natal</li><li>Estradas: começámos mal</li><li>Habitação: imóveis do Estado para as câmaras</li><li>Oeiras: gestores têm de devolver dinheiro</li><li>Redes sociais: queixas triplicaram</li><li>Açores: ataque informático</li><li>Asilo: o número mais baixo desde 1997</li><li>Cuidados: metade dos recursos tem razão</li><li>Estíria: camião de vitelos travado</li><li>Neve e montanha</li><li>França: um sábado de tensão</li><li>Berlim: mercado de Natal</li><li>Mar Negro: Roménia acusa a Rússia</li><li>Cuba: ameaça a Raúl Castro</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-21.mp3" length="5606445" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-21</guid>
-   <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>934</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

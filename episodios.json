@@ -1,5 +1,29 @@
 [
  {
+  "dia": "2026-12-28",
+  "titulo": "Jornal de segunda-feira, 28 de dezembro de 2026",
+  "resumo": "Neste jornal: Ryanair: segundo dia de greve; Lisboa: greve no lixo; Violência contra as mulheres; Política: a mensagem de Natal de Montenegro; Estradas e tempo; Concerto de Ano Novo: polémica com o maestro; Áustria vai presidir à OSCE; Política: economia e reformas; Estíria: incêndios de Natal e avalanches; Sérvia: vitória esmagadora de Saičić; Ucrânia: ataques depois da trégua; Cuba: navio de guerra à vista; Médio Oriente: Israel e Líbano.",
+  "temas": [
+   "Ryanair: segundo dia de greve",
+   "Lisboa: greve no lixo",
+   "Violência contra as mulheres",
+   "Política: a mensagem de Natal de Montenegro",
+   "Estradas e tempo",
+   "Concerto de Ano Novo: polémica com o maestro",
+   "Áustria vai presidir à OSCE",
+   "Política: economia e reformas",
+   "Estíria: incêndios de Natal e avalanches",
+   "Sérvia: vitória esmagadora de Saičić",
+   "Ucrânia: ataques depois da trégua",
+   "Cuba: navio de guerra à vista",
+   "Médio Oriente: Israel e Líbano"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-28.mp3",
+  "bytes": 5554461,
+  "dur": 925,
+  "data": "Mon, 28 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-27",
   "titulo": "Jornal de domingo, 27 de dezembro de 2026",
   "resumo": "Neste jornal: Greve na Ryanair; Lisboa: o lixo acumula-se; Póvoa de Varzim: jovem desaparecido no mar; O que muda em dois mil e vinte e sete; Avalanches: perigo elevado; Estíria: cortes em cima da mesa; Política nacional: Stocker e a vigilância; Finlândia abate míssil russo; Ucrânia: fim da trégua; Sérvia vai a votos; Mensagens de Natal: Trump e Carlos terceiro; Cuba cada vez mais isolada.",
@@ -143,32 +167,5 @@
   "bytes": 5418381,
   "dur": 903,
   "data": "Tue, 22 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-21",
-  "titulo": "Jornal de segunda-feira, 21 de dezembro de 2026",
-  "resumo": "Neste jornal: Comboios: o fim de semana da greve; Jornalista detido: polémica com a Polícia Judiciária; Orçamento: decisão antes do Natal; Estradas: começámos mal; Habitação: imóveis do Estado para as câmaras; Oeiras: gestores têm de devolver dinheiro; Redes sociais: queixas triplicaram; Açores: ataque informático; Asilo: o número mais baixo desde 1997; Cuidados: metade dos recursos tem razão; Estíria: camião de vitelos travado; Neve e montanha; França: um sábado de tensão; Berlim: mercado de Natal; Mar Negro: Roménia acusa a Rússia; Cuba: ameaça a Raúl Castro.",
-  "temas": [
-   "Comboios: o fim de semana da greve",
-   "Jornalista detido: polémica com a Polícia Judiciária",
-   "Orçamento: decisão antes do Natal",
-   "Estradas: começámos mal",
-   "Habitação: imóveis do Estado para as câmaras",
-   "Oeiras: gestores têm de devolver dinheiro",
-   "Redes sociais: queixas triplicaram",
-   "Açores: ataque informático",
-   "Asilo: o número mais baixo desde 1997",
-   "Cuidados: metade dos recursos tem razão",
-   "Estíria: camião de vitelos travado",
-   "Neve e montanha",
-   "França: um sábado de tensão",
-   "Berlim: mercado de Natal",
-   "Mar Negro: Roménia acusa a Rússia",
-   "Cuba: ameaça a Raúl Castro"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-21.mp3",
-  "bytes": 5606445,
-  "dur": 934,
-  "data": "Mon, 21 Dec 2026 06:00:00 +0100"
  }
 ]
