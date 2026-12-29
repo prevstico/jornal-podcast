@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de terça-feira, 29 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Estradas: números &quot;dramaticamente elevados&quot;</li><li>Lisboa: idosa de noventa anos pode ficar em casa</li><li>Política: mil dias de Montenegro</li><li>Guterres não volta à vida pública</li><li>Ryanair: greve com forte adesão</li><li>Futebol: Porto foge, dérbi hoje</li><li>Petardos: nova tentativa de proibição</li><li>Cuba e Ucrânia: reações em Viena</li><li>Estíria: pobreza e saúde</li><li>Esqui: Haaser quase no pódio</li><li>Estados Unidos atacam Cuba</li><li>Finlândia: Putin admite</li><li>Ucrânia: aviso de grande ataque</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Estradas: números &quot;dramaticamente elevados&quot;</li><li>Lisboa: idosa de noventa anos pode ficar em casa</li><li>Política: mil dias de Montenegro</li><li>Guterres não volta à vida pública</li><li>Ryanair: greve com forte adesão</li><li>Futebol: Porto foge, dérbi hoje</li><li>Petardos: nova tentativa de proibição</li><li>Cuba e Ucrânia: reações em Viena</li><li>Estíria: pobreza e saúde</li><li>Esqui: Haaser quase no pódio</li><li>Estados Unidos atacam Cuba</li><li>Finlândia: Putin admite</li><li>Ucrânia: aviso de grande ataque</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-29.mp3" length="5668653" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>944</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de segunda-feira, 28 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Ryanair: segundo dia de greve</li><li>Lisboa: greve no lixo</li><li>Violência contra as mulheres</li><li>Política: a mensagem de Natal de Montenegro</li><li>Estradas e tempo</li><li>Concerto de Ano Novo: polémica com o maestro</li><li>Áustria vai presidir à OSCE</li><li>Política: economia e reformas</li><li>Estíria: incêndios de Natal e avalanches</li><li>Sérvia: vitória esmagadora de Saičić</li><li>Ucrânia: ataques depois da trégua</li><li>Cuba: navio de guerra à vista</li><li>Médio Oriente: Israel e Líbano</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Ryanair: segundo dia de greve</li><li>Lisboa: greve no lixo</li><li>Violência contra as mulheres</li><li>Política: a mensagem de Natal de Montenegro</li><li>Estradas e tempo</li><li>Concerto de Ano Novo: polémica com o maestro</li><li>Áustria vai presidir à OSCE</li><li>Política: economia e reformas</li><li>Estíria: incêndios de Natal e avalanches</li><li>Sérvia: vitória esmagadora de Saičić</li><li>Ucrânia: ataques depois da trégua</li><li>Cuba: navio de guerra à vista</li><li>Médio Oriente: Israel e Líbano</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-23</guid>
    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>927</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de terça-feira, 22 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Proteção Civil: bombeiros voltam a ter comando próprio</li><li>Ventura já teve alta</li><li>Orçamento: a decisão de Seguro</li><li>Jornalista detido: Carneiro fala de caso inaceitável</li><li>Habitação: PS quer um serviço nacional</li><li>Seguro elogia Marcelo</li><li>Desporto: menos incidentes, mas preocupações</li><li>Energia: preços ainda muito acima de há um ano</li><li>Asilo: o valor mais baixo desde 1997</li><li>Escolas: a nova disciplina de Media e Democracia</li><li>Natal: encomendas e garrafas</li><li>Desporto: Embacher e Brennsteiner</li><li>Líbano: o Hezbollah na rua</li><li>OpenAI: agentes fora do guião</li><li>Equador e Japão</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Proteção Civil: bombeiros voltam a ter comando próprio</li><li>Ventura já teve alta</li><li>Orçamento: a decisão de Seguro</li><li>Jornalista detido: Carneiro fala de caso inaceitável</li><li>Habitação: PS quer um serviço nacional</li><li>Seguro elogia Marcelo</li><li>Desporto: menos incidentes, mas preocupações</li><li>Energia: preços ainda muito acima de há um ano</li><li>Asilo: o valor mais baixo desde 1997</li><li>Escolas: a nova disciplina de Media e Democracia</li><li>Natal: encomendas e garrafas</li><li>Desporto: Embacher e Brennsteiner</li><li>Líbano: o Hezbollah na rua</li><li>OpenAI: agentes fora do guião</li><li>Equador e Japão</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-22.mp3" length="5418381" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-22</guid>
-   <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>903</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
