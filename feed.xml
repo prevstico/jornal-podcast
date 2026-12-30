@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de quarta-feira, 30 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Benfica ganha o dérbi</li><li>Gouveia e Melo: caso arquivado</li><li>Lisboa: idosa da Estrela e lixo</li><li>Saúde e habitação</li><li>Política: o que segura Montenegro</li><li>Seca: mil milhões de euros de prejuízos</li><li>Nascimentos em mínimo histórico</li><li>SPÖ: mudanças no Governo</li><li>Estíria: lares e petardos</li><li>Cuba: Guterres condena, ONU reúne-se</li><li>Gaza: setenta e cinco mil mortos</li><li>Ucrânia e Iémen</li><li>Moçambique: ataques jihadistas</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Benfica ganha o dérbi</li><li>Gouveia e Melo: caso arquivado</li><li>Lisboa: idosa da Estrela e lixo</li><li>Saúde e habitação</li><li>Política: o que segura Montenegro</li><li>Seca: mil milhões de euros de prejuízos</li><li>Nascimentos em mínimo histórico</li><li>SPÖ: mudanças no Governo</li><li>Estíria: lares e petardos</li><li>Cuba: Guterres condena, ONU reúne-se</li><li>Gaza: setenta e cinco mil mortos</li><li>Ucrânia e Iémen</li><li>Moçambique: ataques jihadistas</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-30.mp3" length="5622429" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>937</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de terça-feira, 29 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Estradas: números &quot;dramaticamente elevados&quot;</li><li>Lisboa: idosa de noventa anos pode ficar em casa</li><li>Política: mil dias de Montenegro</li><li>Guterres não volta à vida pública</li><li>Ryanair: greve com forte adesão</li><li>Futebol: Porto foge, dérbi hoje</li><li>Petardos: nova tentativa de proibição</li><li>Cuba e Ucrânia: reações em Viena</li><li>Estíria: pobreza e saúde</li><li>Esqui: Haaser quase no pódio</li><li>Estados Unidos atacam Cuba</li><li>Finlândia: Putin admite</li><li>Ucrânia: aviso de grande ataque</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Estradas: números &quot;dramaticamente elevados&quot;</li><li>Lisboa: idosa de noventa anos pode ficar em casa</li><li>Política: mil dias de Montenegro</li><li>Guterres não volta à vida pública</li><li>Ryanair: greve com forte adesão</li><li>Futebol: Porto foge, dérbi hoje</li><li>Petardos: nova tentativa de proibição</li><li>Cuba e Ucrânia: reações em Viena</li><li>Estíria: pobreza e saúde</li><li>Esqui: Haaser quase no pódio</li><li>Estados Unidos atacam Cuba</li><li>Finlândia: Putin admite</li><li>Ucrânia: aviso de grande ataque</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-24</guid>
    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>937</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de quarta-feira, 23 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Esquadra do Rato: polícias condenados</li><li>Caixa Geral de Depósitos: ciberataque</li><li>Poupança: a quebra mais longa desde a crise financeira</li><li>Política: estabilidade e sondagens</li><li>O Papa vem a Portugal</li><li>Futebol: Porto isolado no Natal</li><li>Sturm Graz: novo treinador</li><li>Bancos: aplicações bloqueadas</li><li>Algoritmos e espionagem</li><li>Estíria e outras regiões</li><li>ONU: uma mulher no topo, para já</li><li>Médio Oriente: tensão com o Irão</li><li>Sérvia e Grécia</li><li>Gronelândia e Moçambique</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Esquadra do Rato: polícias condenados</li><li>Caixa Geral de Depósitos: ciberataque</li><li>Poupança: a quebra mais longa desde a crise financeira</li><li>Política: estabilidade e sondagens</li><li>O Papa vem a Portugal</li><li>Futebol: Porto isolado no Natal</li><li>Sturm Graz: novo treinador</li><li>Bancos: aplicações bloqueadas</li><li>Algoritmos e espionagem</li><li>Estíria e outras regiões</li><li>ONU: uma mulher no topo, para já</li><li>Médio Oriente: tensão com o Irão</li><li>Sérvia e Grécia</li><li>Gronelândia e Moçambique</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-23.mp3" length="5564541" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-23</guid>
-   <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>927</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
