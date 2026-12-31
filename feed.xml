@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de quinta-feira, 31 de dezembro de 2026</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Urgências fechadas na passagem de ano</li><li>Futebol: Pavlidis ao nível de Eusébio</li><li>Lisboa: o lixo e a mudança de ano</li><li>Habitação e economia</li><li>Política: o fim de um ano difícil</li><li>Ataque incendiário à sede do SPÖ</li><li>Concerto de Ano Novo: boicote báltico</li><li>Vinte e cinco anos de euro</li><li>Esqui: Haaser vence em Bormio</li><li>Estíria: cortes geram polémica dentro do ÖVP</li><li>Cuba na ONU: aliados críticos</li><li>Ucrânia: a maior troca de prisioneiros</li><li>Ciberataques em França e Itália</li><li>Mortes no mar e na Argentina</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Urgências fechadas na passagem de ano</li><li>Futebol: Pavlidis ao nível de Eusébio</li><li>Lisboa: o lixo e a mudança de ano</li><li>Habitação e economia</li><li>Política: o fim de um ano difícil</li><li>Ataque incendiário à sede do SPÖ</li><li>Concerto de Ano Novo: boicote báltico</li><li>Vinte e cinco anos de euro</li><li>Esqui: Haaser vence em Bormio</li><li>Estíria: cortes geram polémica dentro do ÖVP</li><li>Cuba na ONU: aliados críticos</li><li>Ucrânia: a maior troca de prisioneiros</li><li>Ciberataques em França e Itália</li><li>Mortes no mar e na Argentina</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-31.mp3" length="5517165" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
+   <itunes:duration>919</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de quarta-feira, 30 de dezembro de 2026</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Benfica ganha o dérbi</li><li>Gouveia e Melo: caso arquivado</li><li>Lisboa: idosa da Estrela e lixo</li><li>Saúde e habitação</li><li>Política: o que segura Montenegro</li><li>Seca: mil milhões de euros de prejuízos</li><li>Nascimentos em mínimo histórico</li><li>SPÖ: mudanças no Governo</li><li>Estíria: lares e petardos</li><li>Cuba: Guterres condena, ONU reúne-se</li><li>Gaza: setenta e cinco mil mortos</li><li>Ucrânia e Iémen</li><li>Moçambique: ataques jihadistas</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Benfica ganha o dérbi</li><li>Gouveia e Melo: caso arquivado</li><li>Lisboa: idosa da Estrela e lixo</li><li>Saúde e habitação</li><li>Política: o que segura Montenegro</li><li>Seca: mil milhões de euros de prejuízos</li><li>Nascimentos em mínimo histórico</li><li>SPÖ: mudanças no Governo</li><li>Estíria: lares e petardos</li><li>Cuba: Guterres condena, ONU reúne-se</li><li>Gaza: setenta e cinco mil mortos</li><li>Ucrânia e Iémen</li><li>Moçambique: ataques jihadistas</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-25</guid>
    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>933</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de quinta-feira, 24 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: promulgado, mas com dúvidas</li><li>Caixa Geral de Depósitos: a aplicação continua parada</li><li>Portugueses a viver sozinhos</li><li>Nazaré: um novo recorde do mundo?</li><li>Dois mil e vinte e seis: um ano de calor e seca</li><li>Estíria: despedimentos e contas públicas</li><li>Centros de dados e o consumo de energia</li><li>Futebol: Laimer outra vez</li><li>Ucrânia: ataques antes das tréguas</li><li>Sérvia: drones russos?</li><li>Israel e o Irão</li><li>Estados Unidos: a Casa Branca e a Cruz Vermelha</li><li>Clint Eastwood</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Orçamento: promulgado, mas com dúvidas</li><li>Caixa Geral de Depósitos: a aplicação continua parada</li><li>Portugueses a viver sozinhos</li><li>Nazaré: um novo recorde do mundo?</li><li>Dois mil e vinte e seis: um ano de calor e seca</li><li>Estíria: despedimentos e contas públicas</li><li>Centros de dados e o consumo de energia</li><li>Futebol: Laimer outra vez</li><li>Ucrânia: ataques antes das tréguas</li><li>Sérvia: drones russos?</li><li>Israel e o Irão</li><li>Estados Unidos: a Casa Branca e a Cruz Vermelha</li><li>Clint Eastwood</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-24.mp3" length="5623149" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-24</guid>
-   <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>937</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

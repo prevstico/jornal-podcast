@@ -1,5 +1,30 @@
 [
  {
+  "dia": "2026-12-31",
+  "titulo": "Jornal de quinta-feira, 31 de dezembro de 2026",
+  "resumo": "Neste jornal: Urgências fechadas na passagem de ano; Futebol: Pavlidis ao nível de Eusébio; Lisboa: o lixo e a mudança de ano; Habitação e economia; Política: o fim de um ano difícil; Ataque incendiário à sede do SPÖ; Concerto de Ano Novo: boicote báltico; Vinte e cinco anos de euro; Esqui: Haaser vence em Bormio; Estíria: cortes geram polémica dentro do ÖVP; Cuba na ONU: aliados críticos; Ucrânia: a maior troca de prisioneiros; Ciberataques em França e Itália; Mortes no mar e na Argentina.",
+  "temas": [
+   "Urgências fechadas na passagem de ano",
+   "Futebol: Pavlidis ao nível de Eusébio",
+   "Lisboa: o lixo e a mudança de ano",
+   "Habitação e economia",
+   "Política: o fim de um ano difícil",
+   "Ataque incendiário à sede do SPÖ",
+   "Concerto de Ano Novo: boicote báltico",
+   "Vinte e cinco anos de euro",
+   "Esqui: Haaser vence em Bormio",
+   "Estíria: cortes geram polémica dentro do ÖVP",
+   "Cuba na ONU: aliados críticos",
+   "Ucrânia: a maior troca de prisioneiros",
+   "Ciberataques em França e Itália",
+   "Mortes no mar e na Argentina"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-31.mp3",
+  "bytes": 5517165,
+  "dur": 919,
+  "data": "Thu, 31 Dec 2026 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-30",
   "titulo": "Jornal de quarta-feira, 30 de dezembro de 2026",
   "resumo": "Neste jornal: Benfica ganha o dérbi; Gouveia e Melo: caso arquivado; Lisboa: idosa da Estrela e lixo; Saúde e habitação; Política: o que segura Montenegro; Seca: mil milhões de euros de prejuízos; Nascimentos em mínimo histórico; SPÖ: mudanças no Governo; Estíria: lares e petardos; Cuba: Guterres condena, ONU reúne-se; Gaza: setenta e cinco mil mortos; Ucrânia e Iémen; Moçambique: ataques jihadistas.",
@@ -140,29 +165,5 @@
   "bytes": 5601117,
   "dur": 933,
   "data": "Fri, 25 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-24",
-  "titulo": "Jornal de quinta-feira, 24 de dezembro de 2026",
-  "resumo": "Neste jornal: Orçamento: promulgado, mas com dúvidas; Caixa Geral de Depósitos: a aplicação continua parada; Portugueses a viver sozinhos; Nazaré: um novo recorde do mundo?; Dois mil e vinte e seis: um ano de calor e seca; Estíria: despedimentos e contas públicas; Centros de dados e o consumo de energia; Futebol: Laimer outra vez; Ucrânia: ataques antes das tréguas; Sérvia: drones russos?; Israel e o Irão; Estados Unidos: a Casa Branca e a Cruz Vermelha; Clint Eastwood.",
-  "temas": [
-   "Orçamento: promulgado, mas com dúvidas",
-   "Caixa Geral de Depósitos: a aplicação continua parada",
-   "Portugueses a viver sozinhos",
-   "Nazaré: um novo recorde do mundo?",
-   "Dois mil e vinte e seis: um ano de calor e seca",
-   "Estíria: despedimentos e contas públicas",
-   "Centros de dados e o consumo de energia",
-   "Futebol: Laimer outra vez",
-   "Ucrânia: ataques antes das tréguas",
-   "Sérvia: drones russos?",
-   "Israel e o Irão",
-   "Estados Unidos: a Casa Branca e a Cruz Vermelha",
-   "Clint Eastwood"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-24.mp3",
-  "bytes": 5623149,
-  "dur": 937,
-  "data": "Thu, 24 Dec 2026 06:00:00 +0100"
  }
 ]
