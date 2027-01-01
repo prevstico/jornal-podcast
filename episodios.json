@@ -1,5 +1,31 @@
 [
  {
+  "dia": "2027-01-01",
+  "titulo": "Jornal de sexta-feira, 1 de janeiro de 2027",
+  "resumo": "Neste jornal: Combustíveis: um aumento de um só dia; O que fica mais caro em 2027; Gigafábrica de inteligência artificial: Portugal avança sozinho; Habitação: menos dinheiro do PRR; Política: Chega volta à revisão constitucional; Concerto de Ano Novo: o ano de Josef Strauss; Adeus aos cigarros eletrónicos descartáveis; Fim do gás liquefeito russo; Extremismo e drogas de violação; A Áustria na presidência da OSCE em 2029; O mundo entra em 2027; Ucrânia: trégua com acusações; Cuba: a CIA contradiz Trump; Médio Oriente: prazo para desarmar o Hamas; Estados Unidos fecham a porta aos carros chineses.",
+  "temas": [
+   "Combustíveis: um aumento de um só dia",
+   "O que fica mais caro em 2027",
+   "Gigafábrica de inteligência artificial: Portugal avança sozinho",
+   "Habitação: menos dinheiro do PRR",
+   "Política: Chega volta à revisão constitucional",
+   "Concerto de Ano Novo: o ano de Josef Strauss",
+   "Adeus aos cigarros eletrónicos descartáveis",
+   "Fim do gás liquefeito russo",
+   "Extremismo e drogas de violação",
+   "A Áustria na presidência da OSCE em 2029",
+   "O mundo entra em 2027",
+   "Ucrânia: trégua com acusações",
+   "Cuba: a CIA contradiz Trump",
+   "Médio Oriente: prazo para desarmar o Hamas",
+   "Estados Unidos fecham a porta aos carros chineses"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2027-01-01.mp3",
+  "bytes": 6179277,
+  "dur": 1029,
+  "data": "Fri, 01 Jan 2027 06:00:00 +0100"
+ },
+ {
   "dia": "2026-12-31",
   "titulo": "Jornal de quinta-feira, 31 de dezembro de 2026",
   "resumo": "Neste jornal: Urgências fechadas na passagem de ano; Futebol: Pavlidis ao nível de Eusébio; Lisboa: o lixo e a mudança de ano; Habitação e economia; Política: o fim de um ano difícil; Ataque incendiário à sede do SPÖ; Concerto de Ano Novo: boicote báltico; Vinte e cinco anos de euro; Esqui: Haaser vence em Bormio; Estíria: cortes geram polémica dentro do ÖVP; Cuba na ONU: aliados críticos; Ucrânia: a maior troca de prisioneiros; Ciberataques em França e Itália; Mortes no mar e na Argentina.",
@@ -139,31 +165,5 @@
   "bytes": 5689965,
   "dur": 948,
   "data": "Sat, 26 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-25",
-  "titulo": "Jornal de sexta-feira, 25 de dezembro de 2026",
-  "resumo": "Neste jornal: Caixa Geral de Depósitos: serviços digitais \"brevemente\"; IVA zero: pode nunca chegar; Contas públicas: défice no fim do ano; Caso do Rato: vinte e cinco processos disciplinares; Segurança: monóxido de carbono e pirotecnia; Estíria: onda de infeções; Campas vandalizadas com suásticas; Ciberataque à KELAG; Política: reforma da saúde e críticas a Karner; Ucrânia: trégua depois de um dia de fogo; ONU: Pollard confirmada; Israel e a União Europeia; Sérvia: novo primeiro-ministro; Brasil: planos de atentados; América do Sul: chuvas mortais.",
-  "temas": [
-   "Caixa Geral de Depósitos: serviços digitais \"brevemente\"",
-   "IVA zero: pode nunca chegar",
-   "Contas públicas: défice no fim do ano",
-   "Caso do Rato: vinte e cinco processos disciplinares",
-   "Segurança: monóxido de carbono e pirotecnia",
-   "Estíria: onda de infeções",
-   "Campas vandalizadas com suásticas",
-   "Ciberataque à KELAG",
-   "Política: reforma da saúde e críticas a Karner",
-   "Ucrânia: trégua depois de um dia de fogo",
-   "ONU: Pollard confirmada",
-   "Israel e a União Europeia",
-   "Sérvia: novo primeiro-ministro",
-   "Brasil: planos de atentados",
-   "América do Sul: chuvas mortais"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-25.mp3",
-  "bytes": 5601117,
-  "dur": 933,
-  "data": "Fri, 25 Dec 2026 06:00:00 +0100"
  }
 ]
