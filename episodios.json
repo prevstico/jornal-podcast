@@ -1,5 +1,29 @@
 [
  {
+  "dia": "2027-01-02",
+  "titulo": "Jornal de sábado, 2 de janeiro de 2027",
+  "resumo": "Neste jornal: Seguro: estabilidade, mas com exigência; Montenegro quer um ano sem eleições; Morreu António Damásio; Estradas: vinte e uma mortes nas festas; Combustíveis e Lisboa sem orçamento; Van der Bellen: abertura entre gerações; Líbano: começa a retirada da ONU; Novas regras para quem conduz; Partidos apresentam as contas; Estados Unidos e Israel atacam o Irão; Ucrânia: fim da trégua; Cuba: preparação para novos ataques; Ciberataques e tempestades.",
+  "temas": [
+   "Seguro: estabilidade, mas com exigência",
+   "Montenegro quer um ano sem eleições",
+   "Morreu António Damásio",
+   "Estradas: vinte e uma mortes nas festas",
+   "Combustíveis e Lisboa sem orçamento",
+   "Van der Bellen: abertura entre gerações",
+   "Líbano: começa a retirada da ONU",
+   "Novas regras para quem conduz",
+   "Partidos apresentam as contas",
+   "Estados Unidos e Israel atacam o Irão",
+   "Ucrânia: fim da trégua",
+   "Cuba: preparação para novos ataques",
+   "Ciberataques e tempestades"
+  ],
+  "url": "https://prevstico.github.io/jornal-podcast/episodios/2027-01-02.mp3",
+  "bytes": 5861469,
+  "dur": 976,
+  "data": "Sat, 02 Jan 2027 06:00:00 +0100"
+ },
+ {
   "dia": "2027-01-01",
   "titulo": "Jornal de sexta-feira, 1 de janeiro de 2027",
   "resumo": "Neste jornal: Combustíveis: um aumento de um só dia; O que fica mais caro em 2027; Gigafábrica de inteligência artificial: Portugal avança sozinho; Habitação: menos dinheiro do PRR; Política: Chega volta à revisão constitucional; Concerto de Ano Novo: o ano de Josef Strauss; Adeus aos cigarros eletrónicos descartáveis; Fim do gás liquefeito russo; Extremismo e drogas de violação; A Áustria na presidência da OSCE em 2029; O mundo entra em 2027; Ucrânia: trégua com acusações; Cuba: a CIA contradiz Trump; Médio Oriente: prazo para desarmar o Hamas; Estados Unidos fecham a porta aos carros chineses.",
@@ -144,26 +168,5 @@
   "bytes": 5602269,
   "dur": 933,
   "data": "Sun, 27 Dec 2026 06:00:00 +0100"
- },
- {
-  "dia": "2026-12-26",
-  "titulo": "Jornal de sábado, 26 de dezembro de 2026",
-  "resumo": "Neste jornal: Caixa Geral de Depósitos: de volta, com cuidados; PS promete lutar pelo IVA zero; Saúde: urgências no Natal; Licht ins Dunkel: quase dezoito milhões; Estíria: cortes sociais e forragem cara; Turismo de inverno a arrancar bem; O Papa: \"despertemos\"; Ucrânia: a trégua aguenta; Venezuela: o sismo esquecido; Cuba e Espanha.",
-  "temas": [
-   "Caixa Geral de Depósitos: de volta, com cuidados",
-   "PS promete lutar pelo IVA zero",
-   "Saúde: urgências no Natal",
-   "Licht ins Dunkel: quase dezoito milhões",
-   "Estíria: cortes sociais e forragem cara",
-   "Turismo de inverno a arrancar bem",
-   "O Papa: \"despertemos\"",
-   "Ucrânia: a trégua aguenta",
-   "Venezuela: o sismo esquecido",
-   "Cuba e Espanha"
-  ],
-  "url": "https://prevstico.github.io/jornal-podcast/episodios/2026-12-26.mp3",
-  "bytes": 5689965,
-  "dur": 948,
-  "data": "Sat, 26 Dec 2026 06:00:00 +0100"
  }
 ]

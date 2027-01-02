@@ -12,6 +12,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Jornal de sábado, 2 de janeiro de 2027</title>
+   <description><![CDATA[<p>Neste jornal:</p><ul><li>Seguro: estabilidade, mas com exigência</li><li>Montenegro quer um ano sem eleições</li><li>Morreu António Damásio</li><li>Estradas: vinte e uma mortes nas festas</li><li>Combustíveis e Lisboa sem orçamento</li><li>Van der Bellen: abertura entre gerações</li><li>Líbano: começa a retirada da ONU</li><li>Novas regras para quem conduz</li><li>Partidos apresentam as contas</li><li>Estados Unidos e Israel atacam o Irão</li><li>Ucrânia: fim da trégua</li><li>Cuba: preparação para novos ataques</li><li>Ciberataques e tempestades</li></ul>]]></description>
+   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Seguro: estabilidade, mas com exigência</li><li>Montenegro quer um ano sem eleições</li><li>Morreu António Damásio</li><li>Estradas: vinte e uma mortes nas festas</li><li>Combustíveis e Lisboa sem orçamento</li><li>Van der Bellen: abertura entre gerações</li><li>Líbano: começa a retirada da ONU</li><li>Novas regras para quem conduz</li><li>Partidos apresentam as contas</li><li>Estados Unidos e Israel atacam o Irão</li><li>Ucrânia: fim da trégua</li><li>Cuba: preparação para novos ataques</li><li>Ciberataques e tempestades</li></ul>]]></content:encoded>
+   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2027-01-02.mp3" length="5861469" type="audio/mpeg"/>
+   <guid isPermaLink="false">jornal-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+   <itunes:duration>976</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Jornal de sexta-feira, 1 de janeiro de 2027</title>
    <description><![CDATA[<p>Neste jornal:</p><ul><li>Combustíveis: um aumento de um só dia</li><li>O que fica mais caro em 2027</li><li>Gigafábrica de inteligência artificial: Portugal avança sozinho</li><li>Habitação: menos dinheiro do PRR</li><li>Política: Chega volta à revisão constitucional</li><li>Concerto de Ano Novo: o ano de Josef Strauss</li><li>Adeus aos cigarros eletrónicos descartáveis</li><li>Fim do gás liquefeito russo</li><li>Extremismo e drogas de violação</li><li>A Áustria na presidência da OSCE em 2029</li><li>O mundo entra em 2027</li><li>Ucrânia: trégua com acusações</li><li>Cuba: a CIA contradiz Trump</li><li>Médio Oriente: prazo para desarmar o Hamas</li><li>Estados Unidos fecham a porta aos carros chineses</li></ul>]]></description>
    <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Combustíveis: um aumento de um só dia</li><li>O que fica mais caro em 2027</li><li>Gigafábrica de inteligência artificial: Portugal avança sozinho</li><li>Habitação: menos dinheiro do PRR</li><li>Política: Chega volta à revisão constitucional</li><li>Concerto de Ano Novo: o ano de Josef Strauss</li><li>Adeus aos cigarros eletrónicos descartáveis</li><li>Fim do gás liquefeito russo</li><li>Extremismo e drogas de violação</li><li>A Áustria na presidência da OSCE em 2029</li><li>O mundo entra em 2027</li><li>Ucrânia: trégua com acusações</li><li>Cuba: a CIA contradiz Trump</li><li>Médio Oriente: prazo para desarmar o Hamas</li><li>Estados Unidos fecham a porta aos carros chineses</li></ul>]]></content:encoded>
@@ -69,16 +79,6 @@
    <guid isPermaLink="false">jornal-2026-12-27</guid>
    <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
    <itunes:duration>933</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Jornal de sábado, 26 de dezembro de 2026</title>
-   <description><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></description>
-   <content:encoded><![CDATA[<p>Neste jornal:</p><ul><li>Caixa Geral de Depósitos: de volta, com cuidados</li><li>PS promete lutar pelo IVA zero</li><li>Saúde: urgências no Natal</li><li>Licht ins Dunkel: quase dezoito milhões</li><li>Estíria: cortes sociais e forragem cara</li><li>Turismo de inverno a arrancar bem</li><li>O Papa: &quot;despertemos&quot;</li><li>Ucrânia: a trégua aguenta</li><li>Venezuela: o sismo esquecido</li><li>Cuba e Espanha</li></ul>]]></content:encoded>
-   <enclosure url="https://prevstico.github.io/jornal-podcast/episodios/2026-12-26.mp3" length="5689965" type="audio/mpeg"/>
-   <guid isPermaLink="false">jornal-2026-12-26</guid>
-   <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
-   <itunes:duration>948</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
